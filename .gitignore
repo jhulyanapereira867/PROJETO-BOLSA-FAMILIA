@@ -1,0 +1,6 @@
+dados/
+*.csv
+venv/
+.ipynb_checkpoints/
+_pycache_.py
+analise_exploratoria.ipynb
